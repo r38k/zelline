@@ -1,6 +1,8 @@
-# zellij-statusbar
+# zelline
 
 Zellijのシンプルな1行ステータスバープラグイン。
+
+このpluginはClaude Codeに書いてもらいました．
 
 ## 特徴
 
@@ -17,7 +19,7 @@ cargo build --release --target wasm32-wasip1
 ## インストール
 
 ```bash
-cp target/wasm32-wasip1/release/zellij-statusbar.wasm ~/.config/zellij/plugins/
+cp target/wasm32-wasip1/release/zelline.wasm ~/.config/zellij/plugins/
 ```
 
 ## 設定
@@ -29,7 +31,7 @@ layout {
     pane
 
     pane size=1 borderless=true {
-        plugin location="file:~/.config/zellij/plugins/zellij_statusbar.wasm" {
+        plugin location="file:~/.config/zellij/plugins/zelline.wasm" {
             pane_hints "New,Move,Close,Rename,Fullscreen,Floating"
             tab_hints "New,Move,Close,Rename,Sync"
             resize_hints "Increase/Decrease,Increase,Decrease"

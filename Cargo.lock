@@ -3430,16 +3430,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "zellij-statusbar"
-version = "0.1.0"
-dependencies = [
- "ansi_term",
- "unicode-width",
- "zellij-tile",
- "zellij-tile-utils",
-]
-
-[[package]]
 name = "zellij-tile"
 version = "0.43.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3510,6 +3500,16 @@ dependencies = [
  "unicode-width",
  "url",
  "uuid",
+]
+
+[[package]]
+name = "zelline"
+version = "0.1.0"
+dependencies = [
+ "ansi_term",
+ "unicode-width",
+ "zellij-tile",
+ "zellij-tile-utils",
 ]
 
 [[package]]
